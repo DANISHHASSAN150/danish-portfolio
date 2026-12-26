@@ -2198,3 +2198,37 @@ img {
     height: 205px;
   }
 }
+ 
+/* ===== Equal Project Card Layout ===== */
+
+.projects-grid {
+  align-items: stretch;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.project-image {
+  flex-shrink: 0;
+}
+
+.project-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-footer {
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 700px) {
+  .project-card {
+    height: auto;
+  }
+}
